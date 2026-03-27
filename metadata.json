@@ -1,0 +1,14 @@
+{
+  "name": "Evolving Chachi Sun",
+  "description": "A dynamic plant that resets to a sprout when traded and grows daily.",
+  "attributes": [
+    {
+      "trait_type": "last_trade_time",
+      "value": 1711500000000
+    },
+    {
+      "trait_type": "current_owner",
+      "value": "xch1_YOUR_INITIAL_WALLET_ADDRESS"
+    }
+  ]
+}
